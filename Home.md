@@ -9,4 +9,5 @@ Welcome to the newcastle-bridges-infographic wiki!
 * https://www.bridgesonthetyne.co.uk/tyneside.html
 * http://www.bbc.co.uk/insideout/northeast/series3/tyne_bridge_northeasthistory.shtml
 * https://www.youtube.com/watch?v=lOdJM30P7l4
+* https://www.my5.tv/britain-s-greatest-bridges/season-1/the-tyne-bridge
 
